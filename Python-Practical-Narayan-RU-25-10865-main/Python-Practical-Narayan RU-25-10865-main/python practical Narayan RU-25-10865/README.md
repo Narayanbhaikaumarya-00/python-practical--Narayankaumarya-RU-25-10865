@@ -1,7 +1,8 @@
 # Python Practical Assignment
 
-- **Name:** Piyush Kumar
-- **Roll Number:** RU-25-10964
+- **Name:** Narayan bhai kaumarya
+- **Roll Number:** RU-25-10865
+- 
 - **Section:** 3-C
 
 ## Attempted Questions
